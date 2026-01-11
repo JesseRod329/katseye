@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:kprofiles.com)",
+      "Skill(frontend-design)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(yes:*)"
+    ]
+  }
+}
